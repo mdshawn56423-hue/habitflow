@@ -1,0 +1,6 @@
+{
+  "name": "HabitFlow",
+  "description": "A premium, clean, and minimal Material 3 Habit Tracker with database, statistics, gamification, and reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
